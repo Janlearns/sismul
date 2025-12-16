@@ -1,0 +1,37 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="bubble" itemID="693ee269-0000020e" symbolType="button" lastModified="1765728873">
+  <timeline>
+    <DOMTimeline name="bubble">
+      <layers>
+        <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMShape>
+                  <fills>
+                    <FillStyle index="1">
+                      <SolidColor color="#FFFFFF"/>
+                    </FillStyle>
+                  </fills>
+                  <strokes>
+                    <StrokeStyle index="1">
+                      <SolidStroke scaleMode="normal">
+                        <fill>
+                          <SolidColor/>
+                        </fill>
+                      </SolidStroke>
+                    </StrokeStyle>
+                  </strokes>
+                  <edges>
+                    <Edge fillStyle1="1" strokeStyle="1" edges="!9830 3760[9830 4723 8594 5405!8594 5405[7358 6087 5609 6087!5609 6087[3859 6087 2623 5405!2623 5405[1387 4723 1387 3760!1387 3760[1387 2797 2623 2115!2623 2115[3859 1433 5609 1433!5609 1433[7358 1433 8594 2115!8594 2115[9830 2797 9830
+ 3760"/>
+                  </edges>
+                </DOMShape>
+                <DOMBitmapInstance libraryItemName="comic-book-bubble-2684015_640-removebg-preview.png"/>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

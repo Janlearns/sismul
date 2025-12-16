@@ -1,0 +1,439 @@
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" backgroundColor="#333333" width="1280" height="720" currentTimeline="1" xflVersion="2.980" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate Windows 21.0 build 38773" majorVersion="21" buildNumber="38773" objectsSnapTo="false" viewAngle3D="100.925968316201" vanishingPoint3DX="640" vanishingPoint3DY="360" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="3CE50BB6-55CF-47A6-B591-01286DDDC64C" fileGUID="BE3A4CA0273DE640B15A0A10E20778D9">
+     <media>
+          <DOMBitmapItem name="5-removebg-preview.png" itemID="693ee8fe-000003ae" sourceLastImported="1765734891" externalFileSize="87199" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="5-removebg-preview.png" bitmapDataHRef="M 14 1765730558.dat" frameRight="13320" frameBottom="7500"/>
+          <DOMBitmapItem name="charEks1-removebg-preview.png" itemID="693ee1ca-000001fb" sourceLastImported="1765734891" externalFileSize="102619" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="charEks1-removebg-preview.png" bitmapDataHRef="M 11 1765728714.dat" frameRight="6700" frameBottom="7640"/>
+          <DOMBitmapItem name="chareks2-removebg-preview.png" itemID="693ee1ca-00000200" sourceLastImported="1765734891" externalFileSize="89076" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="chareks2-removebg-preview.png" bitmapDataHRef="M 12 1765728714.dat" frameRight="7060" frameBottom="7020"/>
+          <DOMBitmapItem name="comic-book-bubble-2684015_640-removebg-preview.png" itemID="693ee217-00000209" sourceLastImported="1765734891" externalFileSize="54497" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="comic-book-bubble-2684015_640-removebg-preview.png" bitmapDataHRef="M 13 1765728791.dat" frameRight="11240" frameBottom="8880"/>
+          <DOMBitmapItem name="download.jpg" itemID="693edca9-000001b3" sourceLastImported="1765734891" externalFileSize="32233" allowSmoothing="true" quality="50" href="download.jpg" bitmapDataHRef="M 2 1765727401.dat" frameRight="14720" frameBottom="9420" isJPEG="true"/>
+          <DOMBitmapItem name="Gemini_Generated_Image_vj618jvj618jvj61-removebg-preview.png" itemID="693ee1ca-000001f6" sourceLastImported="1765734891" externalFileSize="155754" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="Gemini_Generated_Image_vj618jvj618jvj61-removebg-preview.png" bitmapDataHRef="M 10 1765728714.dat" frameRight="10000" frameBottom="10000"/>
+          <DOMBitmapItem name="unnamed-removebg-preview - Copy.png" itemID="693ee00c-000001d3" sourceLastImported="1765734891" externalFileSize="82254" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="unnamed-removebg-preview - Copy.png" bitmapDataHRef="M 5 1765728268.dat" frameRight="10000" frameBottom="5120"/>
+          <DOMBitmapItem name="unnamed-removebg-preview.png" itemID="693ee00c-000001d8" sourceLastImported="1765734891" externalFileSize="73644" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="unnamed-removebg-preview.png" bitmapDataHRef="M 6 1765728268.dat" frameRight="10000" frameBottom="4880"/>
+     </media>
+     <symbols>
+          <Include href="btn1.xml" itemIcon="0" loadImmediate="false" itemID="693ee33a-0000023b" lastModified="1765735596"/>
+          <Include href="btn2.xml" itemIcon="0" loadImmediate="false" itemID="693ee38f-0000026f" lastModified="1765735568"/>
+          <Include href="bubble.xml" itemIcon="0" loadImmediate="false" itemID="693ee269-0000020e" lastModified="1765728873"/>
+          <Include href="Char1.xml" loadImmediate="false" itemID="693eeb74-0000040a" lastModified="1765731188"/>
+          <Include href="CharHallo.xml" loadImmediate="false" itemID="693efcd8-00000288" lastModified="1765735640"/>
+          <Include href="CharSad.xml" loadImmediate="false" itemID="693eebca-00000413" lastModified="1765731274"/>
+          <Include href="Tween 1.xml" itemIcon="1" loadImmediate="false" itemID="693ee2aa-00000217" lastModified="1765728938"/>
+          <Include href="Tween 2.xml" itemIcon="1" loadImmediate="false" itemID="693ee2aa-0000021e" lastModified="1765728938"/>
+          <Include href="Tween 3.xml" itemIcon="1" loadImmediate="false" itemID="693ee31b-0000022d" lastModified="1765729051"/>
+          <Include href="Tween 4.xml" itemIcon="1" loadImmediate="false" itemID="693ee31b-00000235" lastModified="1765729051"/>
+          <Include href="Tween 5.xml" itemIcon="1" loadImmediate="false" itemID="693ee348-00000246" lastModified="1765729096"/>
+          <Include href="Tween 6.xml" itemIcon="1" loadImmediate="false" itemID="693ee348-0000024e" lastModified="1765729096"/>
+          <Include href="Tween 7.xml" itemIcon="1" loadImmediate="false" itemID="693ee42a-0000028d" lastModified="1765729322"/>
+          <Include href="Tween 8.xml" itemIcon="1" loadImmediate="false" itemID="693ee42a-00000292" lastModified="1765729322"/>
+          <Include href="Tween 9.xml" itemIcon="1" loadImmediate="false" itemID="693ee984-000003b3" lastModified="1765730692"/>
+          <Include href="Tween 10.xml" itemIcon="1" loadImmediate="false" itemID="693ee984-000003b7" lastModified="1765730692"/>
+          <Include href="Tween 11.xml" itemIcon="1" loadImmediate="false" itemID="693ee9fe-000003be" lastModified="1765730814"/>
+          <Include href="Tween 12.xml" itemIcon="1" loadImmediate="false" itemID="693eea32-000003c5" lastModified="1765735586"/>
+          <Include href="Tween 13.xml" itemIcon="1" loadImmediate="false" itemID="693eea32-000003c9" lastModified="1765730866"/>
+          <Include href="TxtExit.xml" loadImmediate="false" itemID="693eebd3-00000418" lastModified="1765731283"/>
+          <Include href="TxtHallo.xml" loadImmediate="false" itemID="693efcfb-0000028f" lastModified="1765735675"/>
+          <Include href="txtWelcome.xml" loadImmediate="false" itemID="693eeb60-00000406" lastModified="1765731168"/>
+     </symbols>
+     <timelines>
+          <DOMTimeline name="Scene 1" layerDepthEnabled="true">
+               <layers>
+                    <DOMLayer name="Actions" color="#00FFFF" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="48" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="action" color="#9933CC" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="20" keyMode="9728">
+                                   <Framescript language="JavaScript">
+                                        <script><![CDATA[
+/* Click to Go to Frame and Stop
+Clicking on the specified symbol instance moves the playhead to the specified frame in the timeline and stops the movie.
+Can be used on the main timeline or on movie clip timelines.
+
+Instructions:
+1. Replace the number 5 in the code below with the frame number you would like the playhead to move to when the symbol instance is clicked.
+2.Frame numbers in EaselJS start at 0 instead of 1
+*/
+this.button_2.addEventListener("click", fl_ClickToGoToAndStopAtFrame.bind(this));
+
+function fl_ClickToGoToAndStopAtFrame()
+{
+	this.gotoAndPlay(22);
+}
+]]></script>
+                                   </Framescript>
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="20" duration="28" keyMode="9728">
+                                   <Framescript language="JavaScript">
+                                        <script><![CDATA[this.stop();
+
+]]></script>
+                                   </Framescript>
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="jdl" color="#FF800A" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="9" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="9" duration="2" tweenType="motion" motionTweenSnap="true" hasCustomEase="true" keyMode="22017">
+                                   <tweens>
+                                        <CustomEase target="all">
+                                             <Point/>
+                                             <Point x="0.362499223081327" y="0.339164102993141"/>
+                                             <Point x="0.69479951635742" y="0.652273271134449"/>
+                                             <Point x="1" y="1"/>
+                                        </CustomEase>
+                                   </tweens>
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 12" symbolType="graphic" loop="loop">
+                                             <matrix>
+                                                  <Matrix a="0.0022125244140625" tx="647" ty="187.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="22.6"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="11" duration="7" tweenType="motion" motionTweenSnap="true" hasCustomEase="true" keyMode="22017">
+                                   <tweens>
+                                        <CustomEase target="all">
+                                             <Point/>
+                                             <Point x="0.529472572424913" y="0.107751717080883"/>
+                                             <Point x="0.814262032799703" y="0.271332722550183"/>
+                                             <Point x="1" y="1"/>
+                                        </CustomEase>
+                                   </tweens>
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 12" symbolType="graphic" centerPoint3DX="646.6" centerPoint3DY="187.55" loop="loop">
+                                             <matrix>
+                                                  <Matrix a="0.02056884765625" tx="646.6" ty="187.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="24.3"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="18" tweenType="motion" motionTweenSnap="true" hasCustomEase="true" keyMode="22017">
+                                   <tweens>
+                                        <CustomEase target="all">
+                                             <Point/>
+                                             <Point x="0.450664449023502" y="0.187307689576098"/>
+                                             <Point x="0.706951844133354" y="0.492097682793549"/>
+                                             <Point x="1" y="1"/>
+                                        </CustomEase>
+                                   </tweens>
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 12" symbolType="graphic" centerPoint3DX="639.65" centerPoint3DY="187.55" loop="loop">
+                                             <matrix>
+                                                  <Matrix a="0.329147338867188" tx="639.6" ty="187.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="22.8"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="19" tweenType="motion" motionTweenSnap="true" keyMode="22017">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 12" symbolType="graphic" centerPoint3DX="647.05" centerPoint3DY="187.55" loop="loop">
+                                             <matrix>
+                                                  <Matrix tx="647.05" ty="187.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="20" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 13" symbolType="graphic" loop="loop">
+                                             <matrix>
+                                                  <Matrix tx="647.05" ty="187.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="21" duration="27" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 13" symbolType="graphic" centerPoint3DX="647.05" centerPoint3DY="187.55" loop="loop">
+                                             <matrix>
+                                                  <Matrix tx="647.05" ty="187.55"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="teks" color="#FF0000" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="17" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="17" duration="3" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="TxtHallo">
+                                             <matrix>
+                                                  <Matrix tx="34.6" ty="412.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="58.15" y="28.65"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="20" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="txtWelcome">
+                                             <matrix>
+                                                  <Matrix tx="34.6" ty="412.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="58.15" y="28.65"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="21" duration="27" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="txtWelcome" centerPoint3DX="92.75" centerPoint3DY="441.15">
+                                             <matrix>
+                                                  <Matrix tx="34.6" ty="412.5"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="58.15" y="28.65"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="bubble" color="#FF4FFF" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="17" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="17" duration="3" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="bubble" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="-0.37200927734375" d="0.412384033203125" tx="195.85" ty="366.85"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="20" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="bubble" symbolType="button" centerPoint3DX="91.3" centerPoint3DY="458.4">
+                                             <matrix>
+                                                  <Matrix a="-0.37200927734375" d="0.412384033203125" tx="195.85" ty="366.85"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="21" duration="27" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="bubble" symbolType="button" centerPoint3DX="91.3" centerPoint3DY="458.4">
+                                             <matrix>
+                                                  <Matrix a="-0.37200927734375" d="0.412384033203125" tx="195.85" ty="366.85"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="orang" color="#FF800A" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="7" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="7" duration="10" tweenType="motion" motionTweenSnap="true" keyMode="22017" easeMethodName="sineOut">
+                                   <tweens>
+                                        <Ease target="all" method="sineOut"/>
+                                   </tweens>
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="Tween 7" symbolType="graphic" loop="loop">
+                                             <matrix>
+                                                  <Matrix tx="207.9" ty="898"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="17" duration="4" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="CharHallo">
+                                             <matrix>
+                                                  <Matrix tx="55.05" ty="442"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="148.9" y="152"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="21" duration="27" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="CharHallo" centerPoint3DX="203.95" centerPoint3DY="594">
+                                             <matrix>
+                                                  <Matrix tx="55.05" ty="442"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="148.9" y="152"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="btn_start" color="#9933CC" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="11" tweenType="motion" motionTweenSnap="true" keyMode="22017" easeMethodName="sineOut">
+                                   <tweens>
+                                        <Ease target="all" method="sineOut"/>
+                                   </tweens>
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="btn1" symbolType="button">
+                                             <matrix>
+                                                  <Matrix a="0.113601684570312" d="0.134765625" tx="602.6" ty="359.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="250.05" y="128"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="11" tweenType="motion" motionTweenSnap="true" keyMode="22017">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="btn1" symbolType="button" centerPoint3DX="631" centerPoint3DY="487.65">
+                                             <matrix>
+                                                  <Matrix tx="381" ty="359.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="250" y="128"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="12" duration="5" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="btn1" symbolType="button" centerPoint3DX="631" centerPoint3DY="487.65">
+                                             <matrix>
+                                                  <Matrix tx="381" ty="359.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="250" y="128"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="17" duration="3" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="btn1" symbolType="button" centerPoint3DX="631" centerPoint3DY="487.65">
+                                             <matrix>
+                                                  <Matrix tx="381" ty="359.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="250" y="128"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="20" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="btn1" name="button_2" symbolType="button" centerPoint3DX="631" centerPoint3DY="487.65">
+                                             <matrix>
+                                                  <Matrix tx="381" ty="359.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="250" y="128"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="21" duration="27" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="btn1" name="button_2" symbolType="button" centerPoint3DX="631" centerPoint3DY="487.65">
+                                             <matrix>
+                                                  <Matrix tx="381" ty="359.65"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="250" y="128"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="bg" color="#00FFFF" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="21" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance libraryItemName="download.jpg">
+                                             <matrix>
+                                                  <Matrix a="1.75274658203125" d="1.55619812011719"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                        <DOMBitmapInstance libraryItemName="5-removebg-preview.png">
+                                             <matrix>
+                                                  <Matrix tx="315"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                              <DOMFrame index="21" duration="27" keyMode="9728">
+                                   <elements>
+                                        <DOMBitmapInstance libraryItemName="download.jpg">
+                                             <matrix>
+                                                  <Matrix a="1.75274658203125" d="1.55619812011719"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                        <DOMBitmapInstance libraryItemName="5-removebg-preview.png">
+                                             <matrix>
+                                                  <Matrix tx="315"/>
+                                             </matrix>
+                                        </DOMBitmapInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+     </timelines>
+     <scripts>
+          <GlobalScripts language="Javascript"/>
+     </scripts>
+     <persistentData>
+          <PD n="Mouse Over Event" t="i" v="2"/>
+          <PD n="snippetCounter" t="i" v="3"/>
+          <PD n="Click to Go to Frame and Stop" t="i" v="2"/>
+          <PD n="CreateJSToolkit_timelinedata" v="version&#xA;0.1&#xA;loop&#xA;true"/>
+     </persistentData>
+     <PrinterSettings/>
+     <publishHistory/>
+</DOMDocument>

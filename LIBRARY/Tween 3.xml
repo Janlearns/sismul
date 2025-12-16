@@ -1,0 +1,32 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="Tween 3" itemID="693ee31b-0000022d" symbolType="graphic" lastModified="1765729051">
+  <timeline>
+    <DOMTimeline name="Tween 3" layerDepthEnabled="true">
+      <layers>
+        <DOMLayer name="Layer_1" color="#00FFFF" current="true" isSelected="true">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMSymbolInstance libraryItemName="btn2" selected="true" symbolType="button">
+                  <matrix>
+                    <Matrix tx="-30.9" ty="124.2"/>
+                  </matrix>
+                  <transformationPoint>
+                    <Point x="30.9" y="9.8"/>
+                  </transformationPoint>
+                </DOMSymbolInstance>
+                <DOMSymbolInstance libraryItemName="btn1" selected="true" symbolType="button">
+                  <matrix>
+                    <Matrix tx="-18.9" ty="-143.8"/>
+                  </matrix>
+                  <transformationPoint>
+                    <Point x="18.55" y="14.75"/>
+                  </transformationPoint>
+                </DOMSymbolInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

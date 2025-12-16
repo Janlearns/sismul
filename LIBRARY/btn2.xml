@@ -1,0 +1,44 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="btn2" itemID="693ee38f-0000026f" symbolType="button" lastModified="1765735568">
+  <timeline>
+    <DOMTimeline name="btn2" currentFrame="3">
+      <layers>
+        <DOMLayer name="btn2" color="#00FFFF" current="true" isSelected="true" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance selected="true" libraryItemName="unnamed-removebg-preview.png"/>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="1" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance libraryItemName="unnamed-removebg-preview.png">
+                  <matrix>
+                    <Matrix a="0.873794555664062" d="0.927459716796875" tx="32" ty="9"/>
+                  </matrix>
+                </DOMBitmapInstance>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="2" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance libraryItemName="unnamed-removebg-preview.png">
+                  <matrix>
+                    <Matrix a="0.803207397460938" d="0.762298583984375" tx="49" ty="29"/>
+                  </matrix>
+                </DOMBitmapInstance>
+              </elements>
+            </DOMFrame>
+            <DOMFrame index="3" keyMode="9728">
+              <elements>
+                <DOMBitmapInstance selected="true" libraryItemName="unnamed-removebg-preview.png">
+                  <matrix>
+                    <Matrix a="0.924392700195312" d="0.79302978515625" tx="19" ty="25"/>
+                  </matrix>
+                </DOMBitmapInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>
